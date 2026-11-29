@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texas Hold'em vs. Bots</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Texas Hold'em vs. Bots</h1>
+    <p class="subtitle">One hand at a time. Pick your opponents, deal, and see who wins at the showdown.</p>
+
+    <section class="controls">
+      <label for="botCount">Opponents</label>
+      <select id="botCount">
+        <option value="1">1 bot</option>
+        <option value="2">2 bots</option>
+        <option value="3" selected>3 bots</option>
+        <option value="4">4 bots</option>
+      </select>
+      <button id="dealBtn" class="primary">Deal new hand</button>
+      <button id="nextBtn" disabled>Deal flop</button>
+    </section>
+
+    <section id="opponents" class="row"></section>
+
+    <section class="table">
+      <h2>Community cards</h2>
+      <div id="board" class="cards"></div>
+      <p id="status" class="status">Press "Deal new hand" to start.</p>
+    </section>
+
+    <section class="you">
+      <h2>You</h2>
+      <div id="playerHand" class="cards"></div>
+      <p id="playerRank" class="rank"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
